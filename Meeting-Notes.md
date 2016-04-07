@@ -1,15 +1,15 @@
 ## 4/2/16
 
-Team Member Roles
-Project Manager: Caleb
-iOS Developer: Caleb & Zach
-Web/Back-end Developer: Dylan
-Documentation: Dylan
-Tester/QA: Zach
+**Team Member Roles**
+* Project Manager: Caleb
+* iOS Developer: Caleb & Zach
+* Web/Back-end Developer: Dylan
+* Documentation: Dylan
+* Tester/QA: Zach
 
-Milestones
+**Milestones**
+
 L0
-
 - Confirm screen done
 - Send email/text to dispatch
     - Pickup location
