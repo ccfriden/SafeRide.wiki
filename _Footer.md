@@ -1,11 +1,13 @@
-# Developer Logs
+# Project Team Members
 
-**Week One**
+**Caleb Friden**
+* Project Manager
+* iOS Programmer
 
-Caleb
-* Implemented Map and Confirm screens of app
-* Set-up GitHub Wiki
+**Dylan Secreast**
+* Web Programmer
+* Documentation
 
-Dylan
-
-Zach
+**Zach Jones**
+* iOS Programmer
+* Tester/QA
