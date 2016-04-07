@@ -1,4 +1,4 @@
-**# SafeRide Service Requirements**
+# **SafeRide Service Requirements**
 
 The iOS app will support the following features:
 * Storing UO ID and Phone Number
