@@ -7,7 +7,11 @@
 **Dylan Secreast**
 * Created Meteor web app
 * Set up MongoDB databases for pending requests and scheduled rides queues
-* Added support to manually add reservations to pending requests queue
+* Added Google map w/ 3-mile radius circle around UO
+* Added support to manually add reservations to pending requests and scheduled rides queues
+* Added "admin" page to allow for front-end database purging
+* Added ability to schedule pending requests, transferring the document to the appropriate collection
+* Finalized local testing, preparing to deploy to DigitalOcean server to begin integrating with iOS app
 
 **Zach Jones**
 * example
