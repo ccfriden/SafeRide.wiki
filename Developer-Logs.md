@@ -15,3 +15,15 @@
 
 **Zach Jones**
 * example
+
+### Week Two
+
+**Caleb Friden**
+* example
+
+**Dylan Secreast**
+* Uploaded Meteor webapp to Meteor's Galaxy
+* Pushed initial PHP test file to explore iOS to webapp interface
+
+**Zach Jones**
+* example
