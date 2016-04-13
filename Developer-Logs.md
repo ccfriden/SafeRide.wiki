@@ -19,7 +19,10 @@
 ### Week Two
 
 **Caleb Friden**
-* example
+* Made UI improvements to Confirm and Map screens of iOS app
+* Removed some fringe-case bugs from app
+* Added screen for Request Sent stage of app
+* Changed input selectors for relevant fields, i.e. changed ride time field to timepicker, etc.
 
 **Dylan Secreast**
 * Uploaded Meteor webapp to Meteor's Galaxy
