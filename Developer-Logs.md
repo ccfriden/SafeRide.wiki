@@ -14,7 +14,9 @@
 * Finalized local testing, preparing to deploy to DigitalOcean server to begin integrating with iOS app
 
 **Zach Jones**
-* example
+* Assisted in map and confirmation screens for the iOS app
+* Started looking into UI testing and unit testing
+* Found/fixed some bugs with the iOS app
 
 ### Week Two
 
@@ -29,4 +31,7 @@
 * Pushed initial PHP test file to explore iOS to webapp interface
 
 **Zach Jones**
-* example
+* Implemented Settings page for the iOS app
+* Started working towards using Core Data for the settings page on the iOS app
+* Progressed more on some unit tests for iOS app
+* Fixed some fringe-case bugs from iOS app
