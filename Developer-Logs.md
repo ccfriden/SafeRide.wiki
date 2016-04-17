@@ -32,6 +32,7 @@
 * Migrated Meteor webapp to DigitalOcean server
 * Added socket-io-client package
 * Created websocket on meteor server startup to port 443
+* Added db insert server functions on server startup
 
 **Zach Jones**
 * Implemented Settings page for the iOS app
