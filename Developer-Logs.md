@@ -31,6 +31,7 @@
 * Pushed initial PHP test file to explore iOS to webapp interface
 * Migrated Meteor webapp to DigitalOcean server
 * Added socket-io-client package
+* Created websocket on meteor server startup to port 443
 
 **Zach Jones**
 * Implemented Settings page for the iOS app
