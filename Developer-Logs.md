@@ -39,3 +39,18 @@
 * Started working towards using Core Data for the settings page on the iOS app
 * Progressed more on some unit tests for iOS app
 * Fixed some fringe-case bugs from iOS app
+
+###Week 3
+
+**Caleb Friden**
+* example
+
+**Dylan Secreast**
+* Discovered that the previously used meteor deployment meteor-up (mup) did not allow for websockets
+* Created new server using nginx based meteor-upx (mupx) that theoretically allows for use of websockets
+  * Have been unable to manually configure nginx to connect to websockets
+* Successfully connected client websockets to original host using url: wss://saferide.meteorapp.com/websocket
+  * Began testing Meteor connectivity with SwiftDDP
+
+**Zach Jones**
+*
