@@ -1,4 +1,4 @@
-Welcome to the SafeRide App wiki!
+**Welcome to the SafeRide App wiki!**
 
 # What is the SafeRide App?
 The SafeRide app is a tool set for improving the scheduling process of the University of Oregon's SafeRide Program.
