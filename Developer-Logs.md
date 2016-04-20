@@ -55,6 +55,8 @@
 * Patched issue that prevented ride requests from iOS to be scheduled and transferred to the "Scheduled Rides" queue
 * Added ability to deny pending requests which then get sent to a "Denied Requests" database/queue
 * Added numbered icon notifications of pending, scheduled, and denied queue counts onto the navbar header
+* Added map markers for each document's pickup address in "Scheduled Rides" database
+* Added ability to delete individual scheduled request - transfers to denied database
 
 **Zach Jones**
 * Added core data functionality to the settings page which allows for users to store their default information locally on the phone for future use of the app. (Assisted by Caleb)
