@@ -53,4 +53,5 @@
   * Began testing Meteor connectivity with SwiftDDP
 
 **Zach Jones**
-* example
+* Added core data functionality to the settings page which allows for users to store their default information locally on the phone for future use of the app. (Assisted by Caleb)
+* 
