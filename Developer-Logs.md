@@ -43,7 +43,11 @@
 ###Week 3
 
 **Caleb Friden**
-* example
+* Switched from using POST request to server, to using SwiftDDP to send ride requests.
+* Added SwiftDDP cocoa pod to project, to allow for direct access to Meteor database from iOS app.
+* Implemented iOS app side of sending ride requests to server.
+* Added "Use My Location" option for setting pickup location.
+* Fixed a couple bugs.
 
 **Dylan Secreast**
 * Discovered that the previously used meteor deployment meteor-up (mup) did not allow for websockets
