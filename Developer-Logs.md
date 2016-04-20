@@ -51,10 +51,10 @@
 
 **Dylan Secreast**
 * Discovered that the previously used meteor deployment meteor-up (mup) did not allow for websockets
-* Created new server using nginx based meteor-upx (mupx) that theoretically allows for use of websockets
-  * Have been unable to manually configure nginx to connect to websockets
-* Successfully connected client websockets to original host using url: wss://saferide.meteorapp.com/websocket
-  * Began testing Meteor connectivity with SwiftDDP
+  * Migrated project from Digital Ocean back to galaxy.meteor.com which is configured for websockets
+* Patched issue that prevented ride requests from iOS to be scheduled and transferred to the "Scheduled Rides" queue
+* Added ability to deny pending requests which then get sent to a "Denied Requests" database/queue
+* Added numbered icon notifications of pending, scheduled, and denied queue counts onto the navbar header
 
 **Zach Jones**
 * Added core data functionality to the settings page which allows for users to store their default information locally on the phone for future use of the app. (Assisted by Caleb)
