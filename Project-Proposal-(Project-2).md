@@ -37,25 +37,28 @@ Pickup Time: Upon clicking in the pickup time field, a [ClockPicker](https://wea
 
 On submit/enter ride, a notification is displayed either verifying successful validation and submission, or preventing submission when failing validation with a specific error message highlighting the applicable incorrect fields. 
 ```
-Use Case #2:
+Scheduling Pending Requests
 ```
-
+The Safe Ride employee-facing web app displays a queue of all pending requests made by customers from both the iOS app and the customer-facing web app. Employees have the ability to see all relevant information regarding a request then choose to either approve the request or deny. Both options are in the format of two buttons next to each request, one green and one red, respectively. Approving a request automatically moves the item into the "Scheduled Rides" queue in addition to plotting a marker on the displayed Google Map. Clicking on the marker will display the name, pickup address, and pickup time of the respective reservation. Finally, denying a request will automatically move the item into the "Denied Queue" where employees will have the opportunity to notify the customer.
 ```
-
+Checking Reservation Status
+```
+Customers have the option to verify the current status of their reservation by clicking on the "Check Reservation Status" button on the web app's homepage. Clicking the button causes a modal to popup, prompting the user to enter their UO ID 95#. This field has similar input restrictions as described in the Entering Reservation Request use case. Upon submitting a valid id, a notification will display the status of their reservation depending on which queue it currently resides in: pending, scheduled, or denied. If the user enters a UO ID that does not exist within the database, a error message is displayed reporting to contact Safe Ride by phone.
+```
 ## Other Requirements
 **iOS App:** 
 
-**Web App:** 
+**Web App:** Viewing the Safe Ride employee-side of the web app requires an employee to login with username and password. These credentials are stored in MongoDB and verified when attempting to login. Creating a new employee profile is possible within the "Admin" section of the employee-side, accessible by any other employee that is able to already login. Customers are not able to create accounts, preventing them from accessing any data stored in MongoDB besides that as described in the Checking Reservation Status use case.
 
 ## Value
 **iOS App:** 
 
-**Web App:** 
+**Web App:** Adding a customer-facing platform allows for requesters to have another avenue of access to request a ride. Doing so can often be quicker than placing a request by phone and also ensures data is accurately entered whereas information gathered over the phone may not always be consistent.
 
 ## Design Concept
 **iOS App:** 
 
-**Web App:** 
+**Web App:** Please see [Imgur Album](http://imgur.com/a/3i5Pa) of design concept.
 
 
 
