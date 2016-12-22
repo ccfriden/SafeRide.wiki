@@ -10,10 +10,12 @@
 [[https://github.com/ccfriden/SafeRide/blob/master/Documents/Login.png]]
 
 
+
 **iOS Ride Request Map:**
 
 
 [[https://github.com/ccfriden/SafeRide/blob/master/Documents/map.png]]
+
 
 
 **iOS Ride Request Confirmation:**
